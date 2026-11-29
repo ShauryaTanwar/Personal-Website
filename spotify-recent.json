@@ -1,15 +1,14 @@
 {
   "status": "ok",
   "track": {
-    "name": "Excitement",
+    "name": "The Birds Pt. 2",
     "artists": [
-      "Trippie Redd",
-      "PARTYNEXTDOOR"
+      "The Weeknd"
     ],
-    "album": "Pegasus",
-    "artwork": "https://i.scdn.co/image/ab67616d0000b273d88bce19e9e23948c2d021e4",
-    "spotifyUrl": "https://open.spotify.com/track/38sBVrsUW5VX117fuw9j2y",
-    "playedAt": "2026-11-28T22:51:07.673Z"
+    "album": "Thursday (Original)",
+    "artwork": "https://i.scdn.co/image/ab67616d0000b273e01c2631218e2de27765b7d5",
+    "spotifyUrl": "https://open.spotify.com/track/2yYDijitHN6psA2tH0ndXs",
+    "playedAt": "2026-11-29T02:07:34.599Z"
   },
-  "updatedAt": "2026-11-28T22:55:30.538Z"
+  "updatedAt": "2026-11-29T03:27:06.395Z"
 }
