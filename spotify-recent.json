@@ -1,15 +1,6 @@
 {
-  "status": "ok",
-  "track": {
-    "name": "Fly Shit (feat. Lloyd)",
-    "artists": [
-      "Gucci Mane",
-      "Lloyd"
-    ],
-    "album": "Trap God 2",
-    "artwork": "https://i.scdn.co/image/ab67616d0000b2738fa16847b75aff425b0cb91e",
-    "spotifyUrl": "https://open.spotify.com/track/5K400XRgf6GWybf91VyTvL",
-    "playedAt": "2026-11-30T06:11:43.777Z"
-  },
-  "updatedAt": "2026-11-30T11:39:57.026Z"
+  "status": "temporarily_unavailable",
+  "track": null,
+  "message": "Spotify data is temporarily unavailable.",
+  "updatedAt": "2026-12-01T00:22:07.563Z"
 }
