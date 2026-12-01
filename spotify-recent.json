@@ -1,6 +1,14 @@
 {
-  "status": "temporarily_unavailable",
-  "track": null,
-  "message": "Spotify data is temporarily unavailable.",
-  "updatedAt": "2026-12-01T00:22:07.563Z"
+  "status": "ok",
+  "track": {
+    "name": "The Town",
+    "artists": [
+      "The Weeknd"
+    ],
+    "album": "Kiss Land",
+    "artwork": "https://i.scdn.co/image/ab67616d0000b2730cc6c8a864d2d16a2bc507d4",
+    "spotifyUrl": "https://open.spotify.com/track/3RB6zxrgPQBUxpTtoMW60r",
+    "playedAt": "2026-12-01T16:12:48.736Z"
+  },
+  "updatedAt": "2026-12-01T16:18:48.862Z"
 }
