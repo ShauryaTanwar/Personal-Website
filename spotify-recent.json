@@ -1,14 +1,15 @@
 {
   "status": "ok",
   "track": {
-    "name": "The Town",
+    "name": "Yeh Raat Bheegi Bheegi",
     "artists": [
-      "The Weeknd"
+      "Manna Dey",
+      "Lata Mangeshkar"
     ],
-    "album": "Kiss Land",
-    "artwork": "https://i.scdn.co/image/ab67616d0000b2730cc6c8a864d2d16a2bc507d4",
-    "spotifyUrl": "https://open.spotify.com/track/3RB6zxrgPQBUxpTtoMW60r",
-    "playedAt": "2026-12-01T16:12:48.736Z"
+    "album": "Chori Chori",
+    "artwork": "https://i.scdn.co/image/ab67616d0000b2731b0d2500a6eb6beddc94c59e",
+    "spotifyUrl": "https://open.spotify.com/track/3vwI7iTw0lu7WmSXaTUkda",
+    "playedAt": "2026-12-02T07:27:34.434Z"
   },
-  "updatedAt": "2026-12-01T16:18:48.862Z"
+  "updatedAt": "2026-12-02T13:58:50.495Z"
 }
