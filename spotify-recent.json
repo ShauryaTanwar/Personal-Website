@@ -1,14 +1,16 @@
 {
   "status": "ok",
   "track": {
-    "name": "Company Pt. 4",
+    "name": "Gorgeous",
     "artists": [
-      "Don Toliver"
+      "Kanye West",
+      "Kid Cudi",
+      "Raekwon"
     ],
-    "album": "NITROUS",
-    "artwork": "https://i.scdn.co/image/ab67616d0000b2737daa0908e25a26eb577f6f26",
-    "spotifyUrl": "https://open.spotify.com/track/4eUqjzjXV8qkk3rnwwE2mL",
-    "playedAt": "2026-12-04T17:44:46.963Z"
+    "album": "My Beautiful Dark Twisted Fantasy",
+    "artwork": "https://i.scdn.co/image/ab67616d0000b273d9194aa18fa4c9362b47464f",
+    "spotifyUrl": "https://open.spotify.com/track/23SZWX2IaDnxmhFsSLvkG2",
+    "playedAt": "2026-12-05T00:17:27.941Z"
   },
-  "updatedAt": "2026-12-04T17:52:56.836Z"
+  "updatedAt": "2026-12-05T00:20:46.216Z"
 }
