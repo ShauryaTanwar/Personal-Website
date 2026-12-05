@@ -1,14 +1,15 @@
 {
   "status": "ok",
   "track": {
-    "name": "Sorry Not Sorry",
+    "name": "Traphouse",
     "artists": [
-      "Bryson Tiller"
+      "Tory Lanez",
+      "Nyce"
     ],
-    "album": "T R A P S O U L",
-    "artwork": "https://i.scdn.co/image/ab67616d0000b2738fbf8ef444a2b0acc6ee2faf",
-    "spotifyUrl": "https://open.spotify.com/track/16bHRxM89ue0TiCKARYbRp",
-    "playedAt": "2026-12-05T16:59:42.625Z"
+    "album": "Traphouse",
+    "artwork": "https://i.scdn.co/image/ab67616d0000b27399348af1314929f825656e73",
+    "spotifyUrl": "https://open.spotify.com/track/5rqfg8Hz5D1aCcn2XUxzNA",
+    "playedAt": "2026-12-05T22:19:27.738Z"
   },
-  "updatedAt": "2026-12-05T17:13:38.121Z"
+  "updatedAt": "2026-12-05T23:16:14.949Z"
 }
