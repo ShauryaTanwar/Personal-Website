@@ -1,16 +1,14 @@
 {
   "status": "ok",
   "track": {
-    "name": "Gorgeous",
+    "name": "My Lady",
     "artists": [
-      "Kanye West",
-      "Kid Cudi",
-      "Raekwon"
+      "marQ"
     ],
-    "album": "My Beautiful Dark Twisted Fantasy",
-    "artwork": "https://i.scdn.co/image/ab67616d0000b273d9194aa18fa4c9362b47464f",
-    "spotifyUrl": "https://open.spotify.com/track/23SZWX2IaDnxmhFsSLvkG2",
-    "playedAt": "2026-12-05T00:17:27.941Z"
+    "album": "My Lady",
+    "artwork": "https://i.scdn.co/image/ab67616d0000b2731f5bc5b526c8423125adc8af",
+    "spotifyUrl": "https://open.spotify.com/track/3ely8ruLcndSzzvKCjRJzg",
+    "playedAt": "2026-12-05T08:03:27.334Z"
   },
-  "updatedAt": "2026-12-05T00:20:46.216Z"
+  "updatedAt": "2026-12-05T08:07:17.056Z"
 }
