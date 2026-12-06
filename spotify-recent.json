@@ -1,14 +1,15 @@
 {
   "status": "ok",
   "track": {
-    "name": "King Of The Fall",
+    "name": "Leave This Moment (feat. Malcolm Todd)",
     "artists": [
-      "The Weeknd"
+      "Don Toliver",
+      "Malcolm Todd"
     ],
-    "album": "King Of The Fall",
-    "artwork": "https://i.scdn.co/image/ab67616d0000b273f60419f5fa7a022ddece0809",
-    "spotifyUrl": "https://open.spotify.com/track/7o3Mcis1uKcYDuuJD1W0Rm",
-    "playedAt": "2026-12-06T06:38:36.336Z"
+    "album": "NITROUS",
+    "artwork": "https://i.scdn.co/image/ab67616d0000b2737daa0908e25a26eb577f6f26",
+    "spotifyUrl": "https://open.spotify.com/track/6piTo9mASoxDPLK8jnAqhV",
+    "playedAt": "2026-12-06T21:17:49.112Z"
   },
-  "updatedAt": "2026-12-06T13:14:33.744Z"
+  "updatedAt": "2026-12-06T21:19:37.879Z"
 }
