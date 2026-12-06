@@ -1,15 +1,14 @@
 {
   "status": "ok",
   "track": {
-    "name": "Traphouse",
+    "name": "The Birds Pt. 2",
     "artists": [
-      "Tory Lanez",
-      "Nyce"
+      "The Weeknd"
     ],
-    "album": "Traphouse",
-    "artwork": "https://i.scdn.co/image/ab67616d0000b27399348af1314929f825656e73",
-    "spotifyUrl": "https://open.spotify.com/track/5rqfg8Hz5D1aCcn2XUxzNA",
-    "playedAt": "2026-12-05T22:19:27.738Z"
+    "album": "Thursday (Original)",
+    "artwork": "https://i.scdn.co/image/ab67616d0000b273e01c2631218e2de27765b7d5",
+    "spotifyUrl": "https://open.spotify.com/track/2yYDijitHN6psA2tH0ndXs",
+    "playedAt": "2026-12-06T00:37:14.003Z"
   },
-  "updatedAt": "2026-12-05T23:16:14.949Z"
+  "updatedAt": "2026-12-06T03:59:56.042Z"
 }
