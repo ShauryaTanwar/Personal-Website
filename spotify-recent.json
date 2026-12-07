@@ -1,15 +1,14 @@
 {
   "status": "ok",
   "track": {
-    "name": "NEW LIFE (feat. Ye)",
+    "name": "and she knows",
     "artists": [
-      "Don Toliver",
-      "Ye"
+      "David Lee"
     ],
-    "album": "NITROUS",
-    "artwork": "https://i.scdn.co/image/ab67616d0000b2737daa0908e25a26eb577f6f26",
-    "spotifyUrl": "https://open.spotify.com/track/4KMiqxdXHoL0ibJ3thdUUT",
-    "playedAt": "2026-12-06T21:22:14.438Z"
+    "album": "and she knows",
+    "artwork": "https://i.scdn.co/image/ab67616d0000b27388ffece6bba2726b7e5c0f1a",
+    "spotifyUrl": "https://open.spotify.com/track/41yJ47FHjECPabZ6iw44vI",
+    "playedAt": "2026-12-07T07:01:04.746Z"
   },
-  "updatedAt": "2026-12-07T02:42:47.703Z"
+  "updatedAt": "2026-12-07T12:09:06.945Z"
 }
