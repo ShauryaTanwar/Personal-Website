@@ -1,14 +1,16 @@
 {
   "status": "ok",
   "track": {
-    "name": "and she knows",
+    "name": "Gorgeous",
     "artists": [
-      "David Lee"
+      "Kanye West",
+      "Kid Cudi",
+      "Raekwon"
     ],
-    "album": "and she knows",
-    "artwork": "https://i.scdn.co/image/ab67616d0000b27388ffece6bba2726b7e5c0f1a",
-    "spotifyUrl": "https://open.spotify.com/track/41yJ47FHjECPabZ6iw44vI",
-    "playedAt": "2026-12-07T07:01:04.746Z"
+    "album": "My Beautiful Dark Twisted Fantasy",
+    "artwork": "https://i.scdn.co/image/ab67616d0000b273d9194aa18fa4c9362b47464f",
+    "spotifyUrl": "https://open.spotify.com/track/23SZWX2IaDnxmhFsSLvkG2",
+    "playedAt": "2026-12-07T23:24:09.964Z"
   },
-  "updatedAt": "2026-12-07T12:09:06.945Z"
+  "updatedAt": "2026-12-08T01:59:55.286Z"
 }
