@@ -1,15 +1,14 @@
 {
   "status": "ok",
   "track": {
-    "name": "NEW LIFE (feat. Ye)",
+    "name": "Fireflies",
     "artists": [
-      "Don Toliver",
-      "Ye"
+      "Owl City"
     ],
-    "album": "NITROUS",
-    "artwork": "https://i.scdn.co/image/ab67616d0000b2737daa0908e25a26eb577f6f26",
-    "spotifyUrl": "https://open.spotify.com/track/4KMiqxdXHoL0ibJ3thdUUT",
-    "playedAt": "2026-12-08T11:08:13.683Z"
+    "album": "Ocean Eyes",
+    "artwork": "https://i.scdn.co/image/ab67616d0000b273785d4e702802da500fc78b32",
+    "spotifyUrl": "https://open.spotify.com/track/3DamFFqW32WihKkTVlwTYQ",
+    "playedAt": "2026-12-08T21:46:26.045Z"
   },
-  "updatedAt": "2026-12-08T13:03:40.156Z"
+  "updatedAt": "2026-12-09T00:00:15.782Z"
 }
