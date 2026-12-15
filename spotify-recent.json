@@ -1,14 +1,15 @@
 {
   "status": "ok",
   "track": {
-    "name": "Nicole Kidman",
+    "name": "NEW LIFE (feat. Ye)",
     "artists": [
-      "ADÉLA"
+      "Don Toliver",
+      "Ye"
     ],
-    "album": "PRIMA",
-    "artwork": "https://i.scdn.co/image/ab67616d0000b273ac9d5d5263e9f03802d6864c",
-    "spotifyUrl": "https://open.spotify.com/track/70cHKK8bHAfJrOGVnfRG9J",
-    "playedAt": "2026-12-14T06:48:47.873Z"
+    "album": "NITROUS",
+    "artwork": "https://i.scdn.co/image/ab67616d0000b2737daa0908e25a26eb577f6f26",
+    "spotifyUrl": "https://open.spotify.com/track/4KMiqxdXHoL0ibJ3thdUUT",
+    "playedAt": "2026-12-15T03:18:28.793Z"
   },
-  "updatedAt": "2026-12-14T09:34:14.697Z"
+  "updatedAt": "2026-12-15T06:59:13.960Z"
 }
