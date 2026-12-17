@@ -1,14 +1,15 @@
 {
   "status": "ok",
   "track": {
-    "name": "DA WIZARD",
+    "name": "Burn This Shit Down (from GTAVI: The Album)",
     "artists": [
-      "Travis Scott"
+      "Travis Scott",
+      "Grand Theft Auto VI"
     ],
-    "album": "JACKBOYS 2",
-    "artwork": "https://i.scdn.co/image/ab67616d0000b273efbd6db75af779c6028cb95c",
-    "spotifyUrl": "https://open.spotify.com/track/3GD2JOOvVAh6uN3iTyHw6O",
-    "playedAt": "2026-12-17T01:44:52.614Z"
+    "album": "Burn This Shit Down (from GTAVI: The Album)",
+    "artwork": "https://i.scdn.co/image/ab67616d0000b2732fa89435dbcfc1d7d4c2e30a",
+    "spotifyUrl": "https://open.spotify.com/track/30YpKShBDGUAGfUx2BfVIb",
+    "playedAt": "2026-12-17T04:12:04.990Z"
   },
-  "updatedAt": "2026-12-17T02:13:55.642Z"
+  "updatedAt": "2026-12-17T08:29:41.337Z"
 }
