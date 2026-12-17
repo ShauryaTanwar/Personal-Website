@@ -1,14 +1,17 @@
 {
   "status": "ok",
   "track": {
-    "name": "Tell Your Friends",
+    "name": "Aaron Burr, Sir",
     "artists": [
-      "The Weeknd"
+      "Lin-Manuel Miranda",
+      "Leslie Odom Jr.",
+      "Daveed Diggs",
+      "Okieriete Onaodowan"
     ],
-    "album": "Beauty Behind The Madness",
-    "artwork": "https://i.scdn.co/image/ab67616d0000b2737fcead687e99583072cc217b",
-    "spotifyUrl": "https://open.spotify.com/track/1mhVXWduD8ReDwusfaHNwU",
-    "playedAt": "2026-12-17T19:47:20.762Z"
+    "album": "Hamilton (Original Broadway Cast Recording)",
+    "artwork": "https://i.scdn.co/image/ab67616d0000b273d72fb5571087bca0a2fed008",
+    "spotifyUrl": "https://open.spotify.com/track/6dr7ekfhlbquvsVY8D7gyk",
+    "playedAt": "2026-12-17T22:13:35.372Z"
   },
-  "updatedAt": "2026-12-17T19:49:08.230Z"
+  "updatedAt": "2026-12-17T23:12:12.077Z"
 }
