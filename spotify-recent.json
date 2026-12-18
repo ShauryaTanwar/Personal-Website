@@ -1,16 +1,15 @@
 {
   "status": "ok",
   "track": {
-    "name": "Home (with Machine Gun Kelly, X Ambassadors & Bebe Rexha)",
+    "name": "Bang Bang",
     "artists": [
-      "mgk",
-      "X Ambassadors",
-      "Bebe Rexha"
+      "K'NAAN",
+      "Adam Levine"
     ],
-    "album": "Home (with Machine Gun Kelly, X Ambassadors & Bebe Rexha) [From Bright: The Album]",
-    "artwork": "https://i.scdn.co/image/ab67616d0000b2737a3fbbab0e9fb050a08fa065",
-    "spotifyUrl": "https://open.spotify.com/track/0OI7AFifLSoGzpb8bdBLLV",
-    "playedAt": "2026-12-18T02:37:57.238Z"
+    "album": "Troubadour",
+    "artwork": "https://i.scdn.co/image/ab67616d0000b273a3a8f20705f6f1d9adf84551",
+    "spotifyUrl": "https://open.spotify.com/track/61YzdCCBPM5Pc7lIiD5i8C",
+    "playedAt": "2026-12-18T19:44:40.225Z"
   },
-  "updatedAt": "2026-12-18T15:15:43.775Z"
+  "updatedAt": "2026-12-18T19:48:33.874Z"
 }
