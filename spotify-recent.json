@@ -1,14 +1,15 @@
 {
   "status": "ok",
   "track": {
-    "name": "Lady of Neptune",
+    "name": "Fly Shit (feat. Lloyd)",
     "artists": [
-      "Tory Lanez"
+      "Gucci Mane",
+      "Lloyd"
     ],
-    "album": "PLAYBOY",
-    "artwork": "https://i.scdn.co/image/ab67616d0000b2736cb77fdd20d0377bc978a380",
-    "spotifyUrl": "https://open.spotify.com/track/1ZqvVE8uiqOxtJ2E8FLl8x",
-    "playedAt": "2026-12-18T21:50:53.979Z"
+    "album": "Trap God 2",
+    "artwork": "https://i.scdn.co/image/ab67616d0000b2738fa16847b75aff425b0cb91e",
+    "spotifyUrl": "https://open.spotify.com/track/5K400XRgf6GWybf91VyTvL",
+    "playedAt": "2026-12-19T01:05:58.487Z"
   },
-  "updatedAt": "2026-12-18T23:12:22.680Z"
+  "updatedAt": "2026-12-19T02:11:29.196Z"
 }
