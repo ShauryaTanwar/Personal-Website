@@ -1,14 +1,14 @@
 {
   "status": "ok",
   "track": {
-    "name": "POWER",
+    "name": "Valerie",
     "artists": [
-      "Kanye West"
+      "The Weeknd"
     ],
-    "album": "My Beautiful Dark Twisted Fantasy",
-    "artwork": "https://i.scdn.co/image/ab67616d0000b273d9194aa18fa4c9362b47464f",
-    "spotifyUrl": "https://open.spotify.com/track/2gZUPNdnz5Y45eiGxpHGSc",
-    "playedAt": "2026-12-19T20:51:59.930Z"
+    "album": "Trilogy",
+    "artwork": "https://i.scdn.co/image/ab67616d0000b273158c84a1b6f8b935dc7fa9a9",
+    "spotifyUrl": "https://open.spotify.com/track/5JaqApg5415jtjdyjY3wa9",
+    "playedAt": "2026-12-19T20:59:33.558Z"
   },
-  "updatedAt": "2026-12-19T20:53:35.919Z"
+  "updatedAt": "2026-12-19T23:39:07.954Z"
 }
