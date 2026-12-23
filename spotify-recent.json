@@ -1,14 +1,15 @@
 {
   "status": "ok",
   "track": {
-    "name": "TBH",
+    "name": "RATHER BE (feat. Lithe)",
     "artists": [
-      "PARTYNEXTDOOR"
+      "The Kid LAROI",
+      "Lithe"
     ],
-    "album": "PARTYNEXTDOOR",
-    "artwork": "https://i.scdn.co/image/ab67616d0000b27379fd57b58ee8c261d4cffa4c",
-    "spotifyUrl": "https://open.spotify.com/track/5m0vvCGLvdb16zG8P32UVZ",
-    "playedAt": "2026-12-22T21:54:57.494Z"
+    "album": "BEFORE I FORGET",
+    "artwork": "https://i.scdn.co/image/ab67616d0000b2734ee3d2ae694b3b78125a5443",
+    "spotifyUrl": "https://open.spotify.com/track/1IwA4UYENdDLtR0IlfYFnE",
+    "playedAt": "2026-12-23T00:40:42.052Z"
   },
-  "updatedAt": "2026-12-22T22:56:52.496Z"
+  "updatedAt": "2026-12-23T03:06:00.021Z"
 }
