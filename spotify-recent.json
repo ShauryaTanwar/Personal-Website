@@ -1,15 +1,14 @@
 {
   "status": "ok",
   "track": {
-    "name": "The Way",
+    "name": "Risk It All",
     "artists": [
-      "Ariana Grande",
-      "Mac Miller"
+      "Bruno Mars"
     ],
-    "album": "Yours Truly",
-    "artwork": "https://i.scdn.co/image/ab67616d0000b2734bb9f35da9ff34b1e2314d8e",
-    "spotifyUrl": "https://open.spotify.com/track/06EL94D0TA27Ik0Ke5usbj",
-    "playedAt": "2026-12-24T20:51:26.444Z"
+    "album": "The Romantic",
+    "artwork": "https://i.scdn.co/image/ab67616d0000b2733eb8dc748f7efb1470f74395",
+    "spotifyUrl": "https://open.spotify.com/track/5y2ijHECwFYWqcAHKTZgzD",
+    "playedAt": "2026-12-24T23:14:23.253Z"
   },
-  "updatedAt": "2026-12-24T21:00:21.512Z"
+  "updatedAt": "2026-12-25T01:13:17.794Z"
 }
