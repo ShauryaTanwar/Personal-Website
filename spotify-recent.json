@@ -1,14 +1,15 @@
 {
   "status": "ok",
   "track": {
-    "name": "Fuck The Pain Away (Lost Tapes 2022)",
+    "name": "The Way",
     "artists": [
-      "Tory Lanez"
+      "Ariana Grande",
+      "Mac Miller"
     ],
-    "album": "Fuck The Pain Away (Lost Tapes 2022)",
-    "artwork": "https://i.scdn.co/image/ab67616d0000b273f608866b0fb7dca0a5908cf9",
-    "spotifyUrl": "https://open.spotify.com/track/1qZUQIWMamlw2iONSC10tT",
-    "playedAt": "2026-12-28T22:42:00.296Z"
+    "album": "Yours Truly",
+    "artwork": "https://i.scdn.co/image/ab67616d0000b2734bb9f35da9ff34b1e2314d8e",
+    "spotifyUrl": "https://open.spotify.com/track/06EL94D0TA27Ik0Ke5usbj",
+    "playedAt": "2026-12-28T22:46:12.669Z"
   },
-  "updatedAt": "2026-12-29T03:36:01.179Z"
+  "updatedAt": "2026-12-29T11:36:12.395Z"
 }
